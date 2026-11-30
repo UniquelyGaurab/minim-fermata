@@ -21,3 +21,5 @@ Thumbs.db
 
 # Backups made while testing
 *.minim
+# ...but keep the golden backup files the compatibility tests read
+!core/src/test/resources/golden/*.minim
